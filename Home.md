@@ -1,0 +1,31 @@
+Welcome to the Module-1---Getting-Started wiki!
+# 1 Introduction
+In this exercise, you’ll be introduced to programming a microcontroller. We’ll provide you with some
+skeleton code (i.e., code that is partially written but still needs some meat on its bones) and ask you
+to change parameters and logical elements to achieve the desired behavior.
+
+Though the end result will hardly be groundbreaking – you’ll simply turn an LED on and off – it will
+demonstrate basic functionality and prove that your setup is alive and well. Starting with the basic
+program provided in this activity, you will add functionality throughout the course until your robot
+is able to complete the complex tasks for the final project.
+
+Unlike the trivial `Blink` example provided by the Arduino IDE, you will implement similar behavior
+using a _state machine_, which will serve as the framework for almost everything you do with your
+robot this term (and many future projects). A state machine is an important tool that can be used to
+manage complex behaviors in robots, and you will be expected to develop and implement more of
+the details as the course progresses.
+
+# 1.1 Objectives
+
+Upon successful completion of this activity, a student will be able to:
+* Edit and upload code to a microcontroller, in this case the microcontroller on the Romi Control Board,
+* Use basic library routines to read inputs and control outputs,
+* Use program flow control (`for`, `while`, and `if..else` statements) to control the behavior of a microcontroller, and
+* Describe how a simple state machine can be used to control a robot’s behavior.
+
+The specific board that you’ll use is the Romi Control Board, which we’ll often refer to simply as your
+“Romi”. The “brains” of the Romi is the `ATmega32u4`, a low-cost microcontroller from Atmel that
+is the same microprocessor found on the Arduino Leonardo. The Romi Control Board includes the
+chip, several sensors, and a number of useful interfaces: a USB connection for programming, pins
+for connecting additional sensors and circuits, and so forth. Figure 1 shows an annotated diagram
+of the Control Board.
