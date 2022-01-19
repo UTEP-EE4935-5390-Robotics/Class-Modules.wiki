@@ -28,8 +28,28 @@ Upon successful completion of this activity, a student will be able to:
 
 The specific board that you’ll use is the Romi Control Board, which we’ll often refer to simply as your
 “Romi”. The “brains” of the Romi is the [`ATmega32u4`](https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7766-8-bit-AVR-ATmega16U4-32U4_Datasheet.pdf), a low-cost microcontroller from Microchip that
-is the same microprocessor found on the Arduino Leonardo. The Romi Control Board includes the
+is the same microprocessor found on the Arduino Leonardo. The [Romi Control Board](https://www.pololu.com/product/3544) includes the
 chip, several sensors, and a number of useful interfaces: a USB connection for programming, pins
 for connecting additional sensors and circuits, and so forth. Figure 1 shows an annotated diagram
 of the Control Board.
-## 
+
+# 2 Preparation
+
+To get started:
+
+* Review [How do microcontrollers work?](https://www.autodesk.com/products/eagle/blog/how-microcontrollers-work/)
+
+* Install an Integrated Development Environment (IDE), which you will need for programming your robot. For this course, we will be using `Visual Studio Code` (VSCode) with the `platformio` extension, and all example code used in the class will be formatted for use in this environment. _**If you are using a UTEP computer, you the instructor may need to help with installation of the software.**_
+
+1. To install both `VSCode` and `platformio`, follow the instructions on the [platformio webpage](https://platformio.org/install/ide?install=vscode).
+2. Read through the [Quick Start Guide](https://docs.platformio.org/en/latest/integration/ide/vscode.html#quick-start) for how to set up a project.
+3. Familiarize yourself with the [PlatformIO Toolbar](https://docs.platformio.org/en/latest/integration/ide/vscode.html#platformio-toolbar).
+
+`platformio` is a flexible Integrated Development Environment (IDE) that works on all the common operating systems. The setup and workflow is a little different than with the Arduino IDE, but `platformio` has some nice features, such as automatic code completion, the ability to click into function definitions, and `github` integration. In short, it is a more professional development environment than the Arduino IDE, so we prefer it for code development. We hope you will spend some time exploring its capabilities.
+
+Concerned about privacy? By default, both `VSCode` and `platformio` share telemetry with developers. Instructions for disabling telemetry can be found on these pages:
+
+* [`VSCode`](https://code.visualstudio.com/docs/getstarted/telemetry)
+* [`platformio`](https://docs.platformio.org/en/latest/core/userguide/cmd_settings.html#enable-telemetry)
+
+
