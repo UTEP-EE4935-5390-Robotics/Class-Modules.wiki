@@ -1,4 +1,7 @@
-Welcome to the Module-1---Getting-Started wiki!
+# Welcome to the Module-1---Getting-Started wiki!
+
+This tutorial is adapted from the [2022 WPI NSF Intro to Robotics Workshop](https://github.com/WPIRoboticsEngineering/NSF-Intro-to-Robotics-Workshop/blob/main/activities/build%20instructions/hello%20world.pdf)
+
 # 1 Introduction
 In this exercise, you’ll be introduced to programming a microcontroller. We’ll provide you with some
 skeleton code (i.e., code that is partially written but still needs some meat on its bones) and ask you
@@ -15,7 +18,7 @@ robot this term (and many future projects). A state machine is an important tool
 manage complex behaviors in robots, and you will be expected to develop and implement more of
 the details as the course progresses.
 
-# 1.1 Objectives
+## 1.1 Objectives
 
 Upon successful completion of this activity, a student will be able to:
 * Edit and upload code to a microcontroller, in this case the microcontroller on the Romi Control Board,
@@ -29,3 +32,4 @@ is the same microprocessor found on the Arduino Leonardo. The Romi Control Board
 chip, several sensors, and a number of useful interfaces: a USB connection for programming, pins
 for connecting additional sensors and circuits, and so forth. Figure 1 shows an annotated diagram
 of the Control Board.
+## 
