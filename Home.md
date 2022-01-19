@@ -2,6 +2,8 @@
 
 This tutorial is adapted from the [2022 WPI NSF Intro to Robotics Workshop](https://github.com/WPIRoboticsEngineering/NSF-Intro-to-Robotics-Workshop/blob/main/activities/build%20instructions/hello%20world.pdf)
 
+This tutorial is intended for the Spring 2022 UTEP EE4395 / EE5390 Mobile Robotics course.  If you spot an error, please notify the instructor.
+
 # 1 Introduction
 In this exercise, you’ll be introduced to programming a microcontroller. We’ll provide you with some
 skeleton code (i.e., code that is partially written but still needs some meat on its bones) and ask you
