@@ -27,7 +27,7 @@ Upon successful completion of this activity, a student will be able to:
 * Describe how a simple state machine can be used to control a robot’s behavior.
 
 The specific board that you’ll use is the Romi Control Board, which we’ll often refer to simply as your
-“Romi”. The “brains” of the Romi is the `ATmega32u4`, a low-cost microcontroller from Atmel that
+“Romi”. The “brains” of the Romi is the [`ATmega32u4`](https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7766-8-bit-AVR-ATmega16U4-32U4_Datasheet.pdf), a low-cost microcontroller from Microchip that
 is the same microprocessor found on the Arduino Leonardo. The Romi Control Board includes the
 chip, several sensors, and a number of useful interfaces: a USB connection for programming, pins
 for connecting additional sensors and circuits, and so forth. Figure 1 shows an annotated diagram
