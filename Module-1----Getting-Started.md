@@ -136,6 +136,7 @@ In your code, you tell your robot to write to the Serial Monitor using,
 
      Serial.print(<data>);
 and
+
      Serial.println(<data>);
 
 where the second version will send a newline character after it sends the data, causing the output to scroll. data can be text or numbers, where the former must be enclosed in quotes, e.g.:
@@ -152,4 +153,44 @@ would output:
      Temperature A = 22.5
      Temperature B = 30.1
 
+The _float_ denotes that a variable can have decimal places – in computer-speak, it is referred to as a _floating-point number_.
+
+**Procedure**
+
+1. Open the Serial Monitor (the icon that looks like a plug in the toolbar – see the [platformio Quick Start](https://docs.platformio.org/en/latest/integration/ide/vscode.html#platformio-toolbar) for more details). Press the button labelled `A` on the Romi Control Board. You should see a response in the Serial Monitor every time you press the button.
+
+Later, you will make edits to the code, but first, let us discuss how the code works. The first few lines declare some variables to manage the hardware. The most important thing to note is the creation of a variable, `robotState`, that will allow the program to keep track of what it is doing. In this simple example, the robot is either active or idle (which are really just placeholders for now – we’ll fill in more actions and more states as the term progresses).
+
+The `setup()` function, which is run once each time the program restarts, does some more initialization. Then we get to the `loop()` function, which is where the bulk of the work happens. If you’ve worked with an Arduino before, the `loop()` might look a little different than you arre used to. In this
+program, we use a state machine, which is overkill for something as simple as turning an LED on and off, but as we progress through the course, using a state machine will simplify the program as a whole.
+
+Note the following:
+
+* The physical button is read using a `Romi32U4ButtonA` object. We will discuss more about object oriented programming later. For now, just find the line of code that detects when the button is pressed.
+* Physically, when the button is up, the terminals on the button itself are not connected electrically. A special resistor, called a _pullup_ resistor, is used to guarantee that the pin will read `HIGH` when it is not pressed. When the button is pushed down, a circuit is closed and the pin on the
+microcontroller is connected electrically to ground so that the pin will read `LOW`.
+* The program repeatedly _polls_ the pin connected to the button to determine if the voltage has changed. That is, the library does not just look to see what the voltage is, but if the voltage has changed from the last time it checked.
+
+## 4.3 Digital output: Lighting an LED
+While getting information into your robot – sensing – is critical to its operation, we also want our robots to take actions. To do that, you’ll need the microcontroller to output different signals. Here, we will explore digital output, where the microcontroller will output one of two voltages: _HIGH_ or _LOW_. Quite a lot can be done with digital output, but here we will just turn an LED on and off.
+
+In this activity, we use one of the on-board LEDs built into the Romi Control Board. Optionally, students can build a simple LED circuit on a breadboard to give them an introduction to basic electronics.
+
+Procedure
+
+1. Define the LED pin as a constant by adding.
+
+     #define LED_PIN 13
+
+near the top of the code. This will tell the compiler to substitute “_13_” for any instance of _LED_PIN_ in your code (much like “Find and Replace” in a text document, but at compile-time). Doing so will make it so you only have to change one value if you want to change the LED pin – a much easier way to manage your code than changing the numbers everywhere.
+
+2. In the `setup()` routine, add a call to `pinMode()` to declare the LED pin to be an output.
+
+3. In the state machine in the `loop()`, add calls to `digitalWrite()` to turn the LED on or off, as appropriate.
+
+4. Upload your new code. Does the LED go on and off when you press the button?
+
+5. Add a variable, `count`, to the code and initialize it to 0. Add code to add 1 to `count` and print the current value to the serial port every time the LED turns on.
+
+6. Test your system by pressing the button 10 times to verify that each press was registered.
 
