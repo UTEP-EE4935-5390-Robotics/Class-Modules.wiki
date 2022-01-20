@@ -1,3 +1,29 @@
+# Welcome to the UTEP Spring 2022 EE4395 / EE5390 Mobile Robotics class wiki!
+
+This course is adapted from the [2022 WPI NSF Intro to Robotics Workshop](https://github.com/WPIRoboticsEngineering/NSF-Intro-to-Robotics-Workshop/) held in January 2022.
+
+This site is intended for the Spring 2022 UTEP EE4395 / EE5390 Mobile Robotics course.  If you spot an error, please notify the instructor.
+
+# Day 1 - January 18th - Introductions
+
+Today we went over the syllabus and covered basic introductory material.  Please visit the UTEP Blackboard page for more information if you missed it.
+
+# Day 2 - January 20th - Getting Started
+
+For the first module, you will be assembling your basic Romi robot platform and will get getting your software environment installed and working.  By the end of this class, you will have a working robot and be able to program it.  _Yay!_
+
+Remember, this is an experimental class, if you see an error, or some of these instructions are unclear, please make a note of it in your laboratory notebook and let the instructor know, so he can fix it!
+
+* Now, let's [build a robot!](https://github.com/UTEP-EE4935-5390-Robotics/Module-1---Getting-Started/wiki/Assembly-Guide)
+* Next, let's [program a robot!]()
+
+Whew, not bad for day 1!
+
+
+
+
+
+
 # Welcome to the Module-1---Getting-Started wiki!
 
 This tutorial is adapted from the [2022 WPI NSF Intro to Robotics Workshop](https://github.com/WPIRoboticsEngineering/NSF-Intro-to-Robotics-Workshop/blob/main/activities/build%20instructions/hello%20world.pdf)
