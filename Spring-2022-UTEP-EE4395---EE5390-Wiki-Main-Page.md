@@ -14,5 +14,10 @@ For the first module, you will be assembling your basic Romi robot platform and 
 
 Remember, this is an experimental class, if you see an error, or some of these instructions are unclear, please make a note of it in your laboratory notebook and let the instructor know, so he can fix it!
 
+* Now, let's build a robot!
+* Next, let's program a robot!
+
+Whew, not bad for day 1!
+
 
 
