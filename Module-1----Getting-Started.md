@@ -106,7 +106,7 @@ Your Romi Control Board has four buttons built into it. One is a reset button, l
 **Procedure**
 1. Connect your Romi robot Control Board to your computer with the USB cable.
 2. Open up VSCode.
-3. Click on `File` --> `Open Folder...` and select the folder titled `activity00.button`
+3. Click on `File` --> `Open Folder...` and select the folder titled `module01.hello.world`
 
 
 ***
