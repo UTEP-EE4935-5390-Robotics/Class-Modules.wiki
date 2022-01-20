@@ -17,7 +17,7 @@ Remember, this is an experimental class, if you see an error, or some of these i
 * Now, let's [build a robot!](https://github.com/UTEP-EE4935-5390-Robotics/Module-1---Getting-Started/wiki/Assembly-Guide)
 * Next, let's [program a robot!](https://github.com/UTEP-EE4935-5390-Robotics/Module-1---Getting-Started/wiki/Module-1----Getting-Started)
 
-Whew, not bad for day 1!
+Whew, not bad for one day!
 
 
 
