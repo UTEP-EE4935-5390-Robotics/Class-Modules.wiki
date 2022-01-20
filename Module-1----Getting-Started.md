@@ -67,7 +67,11 @@ After installation, use your web browser to navigate [the EE4395/EE5390 class pa
 
 * Windows users may need to install a board driver from Pololu. Scroll down to “Pololu A-Star 32U4 drivers for Windows” on [the Romi Control Board Resources page](https://www.pololu.com/product/3544/resources) from Pololu.
 
+***
+
 * If you have not done so already, assemble your Romi robot. Instructions to assemble your robot can be found in the [Assembly Guide](https://github.com/UTEP-EE4935-5390-Robotics/Module-1---Getting-Started/wiki/Assembly-Guide). 
+
+***
 
 
 TODO, Finish this
