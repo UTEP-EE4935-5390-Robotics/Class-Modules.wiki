@@ -192,5 +192,9 @@ near the top of the code. This will tell the compiler to substitute “_13_” f
 
 5. Add a variable, `count`, to the code and initialize it to 0. Add code to add 1 to `count` and print the current value to the serial port every time the LED turns on.
 
-6. Test your system by pressing the button 10 times to verify that each press was registered.
+6. Add some outputs to your state machine to indicate when the robot is in the Active and Idle states.
+
+7. Add some code to share your teammates names (or team name?  what? too soon?)
+
+8. Test your system by pressing the button 10 times to verify that each press was registered.
 
