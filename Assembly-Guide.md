@@ -13,7 +13,7 @@ In this class with will assemble the robot in multiple phases. This will allow y
 * Potentially a small pair of needle-nose pliers for holding nuts while assembling.  If you need these, ask the instructor.
 * **NOTE:**  One size standoff (the shortest) is has M2.5 threading, whereas all of the other standoffs are threaded 2-56. If you find M2.5 standoffs – you can give them back to the instructor, since none of the provided screws or nuts will work with it.
 
-# Phase 1 - Rolling Chassis (for January 20th lab)
+# 3. Phase 1 - Rolling Chassis (for January 20th lab)
 
 1. **Build the basic Romi.** Referring to the [Romi User’s Guide](https://www.pololu.com/docs/0J68), build the Romi base. You should browse the first three pages of the User’s Guide and then do the build according to [Assembling the Romi Chassis](https://www.pololu.com/docs/0J68/4). Note that if no soldering is necessary, you can skip steps 1-3 and step 5 of the assembly instructions – since it is already done for you!  If, you have a board that isn't soldered, we can fix it quick.
 
