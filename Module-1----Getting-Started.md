@@ -198,3 +198,4 @@ near the top of the code. This will tell the compiler to substitute “_13_” f
 
 8. Test your system by pressing the button 10 times to verify that each press was registered.
 
+Once you have it working, demo it for the instructor.  :-)
