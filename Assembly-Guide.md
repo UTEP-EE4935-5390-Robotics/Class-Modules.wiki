@@ -26,4 +26,15 @@ Congratulations, you have a rolling chassis!  You will become good friends with 
 
 Now, you can return to the main page and complete the _Hello World activity_ to get started programming your robot!
 
+# 4 Phase 2 - Breadboard and IR remote control (For Jan 25th lab)
+
+In this part of the robot build, you will attach a breadboard to the robot.  You will then wire the IR receiver to the robot so you can control it remotely.  There are many locations to mount the breadboard, but an example is shown below.   To complete the part of the build you will need.
+* 1 breadboard
+* 2 3/4" long 2-56 screws
+* 2 2-56 nuts
+* 2 short pieces of tubing (1/4") to form spacers
+* IR receiver (Vishay TSOP38438)
+* IR transmitter
+* Jumper wire kit
+
 
