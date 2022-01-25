@@ -34,6 +34,15 @@ Your goal is to program your Romi such that when you press one of the arrow keys
 
 Head over to the robot build page and follow the instructions to install the breadboard and IR receiver on your robot.
 
+## 2.4 Robot Motion calculations (Pre-lab)
+
+1. Do some research (or use your understanding of geometry) to develop formulas for how far a robot will drive or turn, given a wheel motion.
+For the first formula, assume the wheels are turning the same amount (i.e., the robot is driving straight). For the second, assume for now that the wheels turn the same amount, but in opposite directions.
+
+* The distance a robot will travel, given a wheel diameter and a wheel rotation (in degrees), and
+
+* The angle a robot will turn, given a wheel diameter, wheel track, and a wheel rotation (in degrees).
+
 # 3 Commanding your Romi
 
 The first function we’ll tackle is enabling the Romi to respond to user commands. In the introductory activity (“Hello, World!”), you used the pushbutton on the Romi to detect input from the user. The pushbutton wouldn’t be terribly practical for a mobile robot, however, so we’ll add a wireless solution, specifically an IR remote paired with an IR receiver.
@@ -223,3 +232,53 @@ How far and how fast will the wheel turn? (Hint: Click into the function definit
 
 3. Add code to check if the motion is complete and handle the event.
     * In the state machine in the `loop()` function, uncomment the line that calls `chassis.checkMotionComplete()`.
+    * Write a new function, `handleMotionComplete()`, that simply calls `idle()`. Note that we don’t call `idle()` directly from the state machine because we’ll add more complex behavior in later activities and we don’t want to clutter the state machine.
+
+4. Run the code and open the Serial Monitor. Press the `ARROW_UP` button. Does the wheel turn for a bit and then stop? What happens if you press the `ENTER_SAVE` button while the wheel is turning? Does it stop?
+
+5. Add code so that the `ARROW_DOWN` button commands the Romi to drive backwards the same amount.
+
+6. Add code so that the left and right arrow buttons on the remote command the Romi to turn left and right by 90 degrees. We have provided you with a skeleton `turn()` function, which you can fill in using `chassis.turnFor().`
+
+## 6.2 Adjusting the kinematic parameters
+
+In Section 4.2, you entered nominal dimensions for you robot. Unfortunately, those value won’t match the actual dimensions, which will cause your robot to drive (or turn) the wrong amount. Later on, you will need to execute accurate motions for tasks like picking up and dropping off objects.
+
+Here, you will adjust the wheel diameter and wheel track so that when you command your Romi to drive 50 cm, it drives the correct amount.
+
+**Procedure**
+
+1. Using a tape measure, mark out 50 cm. Set your Romi at one end and command it to drive. Did it go exactly 50 cm?
+
+2. Adjust the wheel diameter so that the Romi will drive 50 cm.
+
+3. Now command the Romi to turn 90 degrees. Did it over- or undershoot?
+
+4. Adjust the wheel track until the turn is 90 degrees.
+
+## 6.3 Testing
+
+Here you will perform some experiments to test your system performance.
+
+**Procedure**
+
+1. For each of the distances below, each team will command their robot to drive that distance for 10 trials. Using a ruler, measure the actual distance travelled for each trial and calculate the average and the standard deviation of the actual motion for each set of trials.  Record the results of your distance tests as a Table. Record each set of trials as an average ± the standard deviation, which is a representation of the reliability. For example, 19.5 ± 0.8. Note: if you don’t have access to a ruler, you can use multiples of a standard 8.5” sheet of paper,
+which is 21.6 cm wide and do your best to estimate the true distance.
+
+* 20cm
+* 40cm
+* 60cm
+* 80 cm
+* 100cm
+
+# End of Lab Thought Questions
+
+1. Describe how you could use `setWheelSpeeds() `and a timer to drive a prescribed distance.
+
+2. Describe a reasonable requirement for how accurately your Romi needs to be able to drive a specified distance. How did you come up with your values?
+
+3. Describe how you calibrated your Romi to drive a given distance. Was your formula from the pre-lab (Section 2.4) accurate?
+
+4. Did your robot performance meet the requirements? Explain.
+
+5. In this activity, you used dead reckoning with the encoders to track how far the robot drove. List five other ways you could keep track of the motion of a wheeled vehicle.
