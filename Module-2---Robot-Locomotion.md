@@ -160,3 +160,66 @@ which will tell the compiler to include the files that define all of the classes
 
 7. Add the following line of code to the `drive()` function (which is still called in responds to the _ARROW_UP_ key):
     `chassis.setWheelSpeeds(60, 0);`
+
+8. Upload the code. Press the _ARROW_UP_ button on your IR remote. If all goes well, the left wheel should start spinning slowly (what are the units on the argument again?). The wheel should stop when you press _ENTER_SAVE_.
+
+In the Romi library, motors are objects. Each motor keeps track of its own speed and position, among other things, and there are functions that can be used to command the motor to go a certain speed or move to a particular position.
+
+The nice part is that with the object-oriented approach, each object contains its own data and is independent of other objects. So, setting the speed for the left motor does not affect the right motor. 
+
+To demonstrate, do the following:
+
+9. Add a line of code to command right_motor to turn _twice_ as fast as the left motor. Look at the definition of `setWheelSpeeds()` to see what each argument does.
+
+10. Upload and run your code. Did the wheels spin at different speeds?
+
+11. Try commanding the right wheel to turn in the opposite direction.
+
+# 5 Tracking motion and dead reckoning
+
+Controlling the motion of your robot with the IR remote is useful, but eventually, you’ll want the Romi to drive autonomously. We’ll cover line following in the next activity, but here we’ll get started with _dead reckoning_. With dead reckoning, the Romi estimates its motion (position, speed, orientation) with only proprioceptive sensors. Imagine closing your eyes and walking across the room. How well do you think you could keep track of your location?
+
+Estimating the Romi’s complete pose, the position and orientation of the robot, is a subject for more advanced modules. Here, we’ll concentrate on driving a specified (straight) distance or turning a specified angle. To do this, the program will monitor the wheel motion as the Romi drives (in the `ROBOT_DRIVE_FOR` state).
+
+## 5.1 Setting PID control parameters
+
+The library has a speed controller built into the Motor class. The controller is designed to use proportional-integral-derivative (PID) control adjust the power sent to the motors so that they turn at the designated speed. By default, only the proportional control is enabled, which will result in a poor performance. To maintain a prescribed speed, you will need to tune the control parameters.
+
+Figure 2 shows a standard control loop for a motor. Starting with a target speed, the control loop determines the error between the target and actual speeds. A control law is used to convert the error to an effort – the voltage sent to the motor, which results in motion. Encoders are used to
+register the actual motor speed, which is fed back through the control loop, which is why this type of control is called feedback control.
+
+**Procedure**
+
+1. In the setup() function, add a line of code right after `chassis.init()` to call,
+    `chassis.setMotorPIDcoeffs(1, 0);`
+
+2. In the `drive()` function, command both wheels to move at 30 cm per second.
+
+3. Adjust proportional by increasing the first value, which is the proportional control gain, by increments of 1, each time uploading the new code to check performance. Gently grab a wheel to see how it reacts – once the motors start vibrating a little, back the value off a bit.
+
+If you time how fast the robot is moving, you will see that it is not moving at 30 cm per second. To get them to track speed, you need to add integral control.
+
+4. Add integral control by adjusting the second argument in increments of 0.1. Again, if you get oscillations, back the value off.
+
+5. Record your final values in your notebook.
+
+# 6 Calibrating the robot motion
+
+Here, you will use library functions to command your robot to drive straight a certain distance and turn a specified angle. You’ll do some tests to _calibrate_ the kinematic parameters so that the specified motion matches the actual motion.
+
+## 6.1 Calling library functions
+
+The library provides a method for driving a set distance and another for turning a specified number of degrees. We have also included a function, `Chassis::checkMotionComplete()` that determines if the commanded motion is finished.
+
+**Procedure**
+
+1. Update the `drive()` function definition to take two arguments: a distance and a speed. What data types will you use?
+
+2. Remove the line that previously commanded the motors to spin and replace it with a line,
+
+    `chassis.driveFor(50, 10);`
+
+How far and how fast will the wheel turn? (Hint: Click into the function definition.)
+
+3. Add code to check if the motion is complete and handle the event.
+    * In the state machine in the `loop()` function, uncomment the line that calls `chassis.checkMotionComplete()`.
