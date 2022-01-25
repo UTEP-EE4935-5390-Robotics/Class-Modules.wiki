@@ -33,8 +33,9 @@ In this part of the robot build, you will attach a breadboard to the robot.  You
 * 2 3/4" long 2-56 screws
 * 2 2-56 nuts
 * 2 short pieces of tubing (1/4") to form spacers
-* IR receiver (Vishay TSOP38438)
+* IR receiver (Vishay TSOP38438 - [Datasheet](https://github.com/UTEP-EE4935-5390-Robotics/Class-Modules/blob/main/wiki%20media/tsop384.pdf))
 * IR transmitter
 * Jumper wire kit
 
+![Romi with Breadboard](https://github.com/UTEP-EE4935-5390-Robotics/Class-Modules/blob/main/wiki%20media/RomiBreadboard.png)
 
