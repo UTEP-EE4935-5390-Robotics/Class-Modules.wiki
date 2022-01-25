@@ -109,6 +109,7 @@ Now that you have the remote working, let’s use it to command the Romi.
 * If the `ENTER_SAVE` button is pressed, the robot goes to the `ROBOT_IDLE` state.
 
 ![Basic State Machine](https://github.com/UTEP-EE4935-5390-Robotics/Class-Modules/blob/main/wiki%20media/Module2-FSM.png)
-Figure 1: Basic Robot State Machine
+
+**Figure 1:** Basic Robot State Machine
 
 * If the robot is in the `ROBOT_IDLE` state and the ARROW_UP button is pressed, call `drive()`. For now, `drive()` just lights the LED and changes the state to `ROBOT_DRIVE_FOR` (we’ll edit the definition of drive() and actually make the Romi drive below).
