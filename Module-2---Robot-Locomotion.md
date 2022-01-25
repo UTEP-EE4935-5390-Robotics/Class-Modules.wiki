@@ -142,5 +142,21 @@ Here, you’ll add code that will make the motors move when you press the button
 
 3. At the top of the main.cpp file, add the line,
 
+`#include <Chassis.h>`
 
+which will tell the compiler to include the files that define all of the classes for controlling the motors.
 
+4. Create a `Chassis` object. If you open the Chassis.h, you will see that the constructor for
+    Chassis takes three arguments:
+    * The wheel diameter (cm),
+    * The number of encoder ticks per wheel rotation (ticks), and
+    * The wheel track, which is the distance between the two drive wheels (cm).
+    The nominal values for these parameters can be found in the [Romi User’s Guide](https://www.pololu.com/docs/0J68).
+
+5. To initialize the chassis object, add the following to the `setup() `routine:
+    `Chassis.init();`
+
+6. Uncomment the line in `idle()` that calls `chassis.idle()`.
+
+7. Add the following line of code to the `drive()` function (which is still called in responds to the _ARROW_UP_ key):
+    `chassis.setWheelSpeeds(60, 0);`
