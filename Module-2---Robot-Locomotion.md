@@ -112,4 +112,35 @@ Now that you have the remote working, let’s use it to command the Romi.
 
 **Figure 1:** Basic Robot State Machine
 
-* If the robot is in the `ROBOT_IDLE` state and the ARROW_UP button is pressed, call `drive()`. For now, `drive()` just lights the LED and changes the state to `ROBOT_DRIVE_FOR` (we’ll edit the definition of drive() and actually make the Romi drive below).
+* If the robot is in the `ROBOT_IDLE` state and the ARROW_UP button is pressed, call `drive()`. For now, `drive()` just lights the LED and changes the state to `ROBOT_DRIVE_FOR` (we’ll edit the definition of `drive()` and actually make the Romi drive below).
+
+2. Run the code and open the _Serial Monitor_. Are you able to switch states? How can you tell?
+
+# 4 Let's get moving!
+
+The next functionwe’ll tackle is driving, a core function of your Romi – there isn’t a whole lot you can do without your Romi being able to move around. Fundamentally, the two drive motors provide the power to drive around, and they are supplemented by wheels, gears, brackets, even the Romi body to provide _mobility_. Here, we’ll focus on the motors and the _encoders_, sensors that are connected to the motors and used to monitor the motor’s motion.
+
+## 4.1 Motors
+
+The motors that come with your robot are _brushed DC motors_. A brushed DC motor – often referred to simply as a “DC motor,” even though there are many other types of DC motors – has a set of fixed magnets and a rotor that acts as an electromagnet to induce rotational motion. The term “brushed” refers to the electrical contacts that allow electrical current to be switched back and forth over the course of each rotation.
+
+Attached to the motors are special sensors called _encoders_, which are attached to a motor shaft and allow a microcontroller to track the motor’s rotation. The small disk that is attached to the motor shaft on each motor contains a number a magnets, and there are sensors that detect the magnets as they pass by. By keeping track of the number of passes, the microcontroller can use the encoders to determine the position of the motors, and from that determine the speed.
+
+The library for the Romi has functions that allow you to set the target speed of the motors, read the actual speed, determine the absolute position, and several others. Here, you will explore the Romi motor interface.
+
+## 4.2 Speed Control
+
+You’ll start by controlling the speed of the motors, which will allow you to explore how _object-oriented programming_ can be used to simplify code.
+
+Here, you’ll add code that will make the motors move when you press the button on your IR remote. Though the LED will turn on and off with only the USB cable plugged in, **the motors will not run unless you have batteries in your Romi and the power turned on.** There are both a button and a switch in the back left corner of the Romi Control Board – the switch has been known to break, so we recommend just using the button to turn the Romi on and off.
+
+**Procedure**
+
+1. _Gently_ turn the wheels back and forth. They should move freely, though you will hear the gears engaging. If the motors are hard to turn or you hear clicking, the magnetic encoder disks may be pressed on too far. For any stuck motor, gently pry off the small brown disk on the side of the motor and then push it back on. It should be pressed on such that the outside edge is just flush with the end of the motor shaft.
+
+2. **Set your Romi on a box so it doesn’t drive off on you.** We’re just showing that we can get the motors going here, and we don’t want your Romi to do a gainer off the table!
+
+3. At the top of the main.cpp file, add the line,
+
+
+
