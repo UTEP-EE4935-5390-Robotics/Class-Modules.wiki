@@ -39,3 +39,19 @@ In this part of the robot build, you will attach a breadboard to the robot.  You
 
 ![Romi with Breadboard](https://github.com/UTEP-EE4935-5390-Robotics/Class-Modules/blob/main/wiki%20media/RomiBreadboard.png)
 
+Procedure
+
+1. Attach your breadboard to the Romi.  (Make sure you document your work!)
+
+(a) Using  plastic tubing, cut (2) 1/4" lengths to be used as spacers. Using 3/4" screws, mount the breadboard to the base with the spacer between the breadboard and the chassis, as shown in the Figure above. Alternatively, you can just use tape or a rubber band to hold the breadboard to the Romi, but do not remove the backing paper on the breadboard – you’ll never get it off if you want to move it later!
+
+(b) Using the provided wires, connect the 5V socket on the Romi Control Board to the ‘+’ power rail on the breadboard. Connect GND to the ‘-’ rail. Refer to [the pin diagram for the Romi](https://www.pololu.com/docs/0J69/3.6) for which pins are where.
+
+2. Connect the IR receiver.
+
+(a) Insert the IR receiver such that it is pointing forward. Connect Vcc on the rangefinder to the ‘+’ rail and Gnd to the ‘-’ rail. Connect the OUT pin to pin 1 on the Romi. The pinout for the sensor can be found on the first page of the [datasheet](https://github.com/UTEP-EE4935-5390-Robotics/Class-Modules/blob/main/wiki%20media/tsop384.pdf).
+
+3. Install batteries
+
+Collect 6 rechargeable batteries and install them in your Romi.
+
