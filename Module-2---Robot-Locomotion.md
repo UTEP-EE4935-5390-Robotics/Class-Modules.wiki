@@ -84,7 +84,7 @@ In this case, the IR receiver is treated as an object, but the code that manages
 
 The standard syntax for calling a member function, often called a _method_, is,
 
-<object>.<method>(<arguments>);
+`<object>.<method>(<arguments>);`
 
 where each method may take zero to several _arguments_.
 
