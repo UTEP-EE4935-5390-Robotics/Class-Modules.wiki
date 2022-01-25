@@ -21,3 +21,89 @@ Your goal is to program your Romi such that when you press one of the arrow keys
 * As part of the Pre-lab activities, you will do some research on kinematics of a differential drive robot.
 
 ## 2.2 Materials
+
+* Your Romi,
+* The IR receiver,
+* The IR remote,
+* The breadboard installed onto your Romi. (See next section),
+* A ruler for measuring distances, and
+* A protractor or some graph paper for measuring angles.
+
+
+## 2.3 Robot Upgrade
+
+Head over to the robot build page and follow the instructions to install the breadboard and IR receiver on your robot.
+
+# 3 Commanding your Romi
+
+The first function we’ll tackle is enabling the Romi to respond to user commands. In the introductory activity (“Hello, World!”), you used the pushbutton on the Romi to detect input from the user. The pushbutton wouldn’t be terribly practical for a mobile robot, however, so we’ll add a wireless solution, specifically an IR remote paired with an IR receiver.
+
+## 3.1 IR remote control
+
+We don’t go into too much detail about how an IR remote works here, but we’ll give enough of an overview to get you started.
+
+When you push a key on an IR remote, it sends a unique code for that key. Depending on the remote, the code typically contains between 8 and 32 bits of information, where each bit is a 1 or a 0. The bits are not determined by a simple turning the IR emitter on or off, however. The IR remote uses a
+modulated signal to send information. In this case, the IR light is toggled on and off at 38 kHz. The information – 1’s and 0’s – are actually encoded by the length of time between bursts of the 38 kHz modulated signal.
+
+**NOTE: Your IR Remote will control ALL Romi robots nearby, so be sure to keep your motors off and keep your Romi up off the ground when you are testing.**
+
+If you’re interested in learning more about IR signaling, you can read about how an IR remote works here:
+* [Very high level overview.](https://electronics.howstuffworks.com/remote-control.htm)
+* [More detailed explanation of how signals are encoded.](https://www.vishay.com/docs/80071/dataform.pdf) The section titled, "The NEC Code" is the most relevant section.
+
+The Vishay IR receiver included with your Romi detects the IR bursts and converts the signal to a series of high and low voltages – voltages that are easily detected by microcontroller. The receiver is resilient to ambient IR radiation – you want to be able to control your TV under any lighting conditions – because it uses a number of techniques to filter the incoming signal. In addition to a physical IR filter (950nm), the receiver is tuned only to look for modulated signals near 38 kHz. Doing so makes the receiver robust against ambient conditions.
+
+We have simplified the use of the IR remote by encapsulating the functionality into a library that runs in the background of your program. All you need to do is initialize the IR receiver and periodically check for new IR codes. The example code demonstrates how to do this.
+
+**Procedure**
+
+**TIP: If the procedure asks you a question, answer it in your notebook.**
+
+1. When you constructed your Romi, you should have added the IR receiver to a breadboard circuit. If you haven’t completed the build, do so now.
+
+2. Open the Module 2 skeleton program, which can be found in the class code repository. (Remember to open the entire folder or `platformio` will be mad.)
+
+3. Upload the program (as is) and open the Serial Monitor.
+
+4. Point your IR remote at the receiver and press some buttons. What do you see in the Serial Monitor? What happens when you hold a button down?
+
+5. In the line where the program checks for a new key press, edit the code to pass true as an argument to the `irDecoder.getCode()` function call. What happens now when you hold down a key?
+
+You should be able to hold down CTRL (command on a mac) on your keyboard and click on the function, at which point `platformio` will take you to the function definition. You don’t have to worry about the details, but you can see that that passing true to the function will allow it to accept repeat codes. By default, the parameter is set to false, which means it will ignore repeats – to send the same code twice, you have to release the button and push it again.
+
+Being able to click on functions to go to their definitions is a very useful feature of `platformio`. Use the serial port whenever you can.
+
+6. From experience, you will probably not want to respond to repeat codes, so change the function call back to how it was when you started.
+
+## 3.2 Object-oriented programming
+
+In C++, code can be organized into _objects_, hence the term “object-oriented programming.” Though not necessary, objects in code often correspond to objects in the real world, for example a motor or a particular sensor. Each object has information about itself and a set of functions, usually called
+_methods_, that are used to interact with it.
+
+In this case, the IR receiver is treated as an object, but the code that manages the receiver does much more than detect the voltage created by the sensor – it keeps track of all the bit patterns, decodes them, and provides the latest result when asked.
+
+The standard syntax for calling a member function, often called a _method_, is,
+
+<object>.<method>(<arguments>);
+
+where each method may take zero to several _arguments_.
+
+Some questions:
+
+1. What line of code is used to define the `IRDecoder` object? What does it take as an argument?
+
+2. What line is used to _initialize_ the decoder?
+
+3. What code is printed when you press the up arrow button on your remote?
+
+4. What code is printed when you press the 1 button? What about the 2?
+
+We have included another file, `ir_codes.h`, that maps the codes from the IR remote to a meaningful name to use in your code.  Locate it and take a look.
+
+Now that you have the remote working, let’s use it to command the Romi.
+
+**Procedure**
+
+1. Edit the `handleKeyPress()` function to implement the basic state machine in Figure 1.
+
+* If the `ENTER_SAVE` button is pressed, the robot goes to the `ROBOT_IDLE` state.
