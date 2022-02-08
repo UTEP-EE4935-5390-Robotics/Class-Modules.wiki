@@ -119,7 +119,7 @@ Here, you will implement proportional control for the purpose of line following.
 
 **Procedure**
 
-1. If starting with the workshop code, adjust the kinematic parameters to what you found in the previous activity.
+1. Start using your code from the previous module.  You can rename it as a new project. If using example code, adjust the kinematic parameters to what you found in the previous activity.
 
 2. Add the `ROBOT_LINING` state to the list of states.
 
