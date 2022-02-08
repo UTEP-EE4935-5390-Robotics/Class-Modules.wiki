@@ -59,3 +59,80 @@ You have been provided with a [line sensor array](https://www.pololu.com/product
 A voltage divider circuit consists of two (or more) resistors in series and can be used to translate a change in resistance (such as a phototransistor that responds to light) into light into a change in voltage that can then be easily read by a microcontroller.  It is by far the most common circuit you may find in electronics.
 
 Please check out the details on the voltage divider on [Wikipedia](https://en.wikipedia.org/wiki/Voltage_divider).   Observe Figure 1 on that page and the resulting relationship between Vin and Vout with Z1 and Z2.   Reproduce these in your notebook. 
+
+Vin is typically connected to some voltage source, and Vout would be connect to an Analog to Digital Conversion (ADC) capable input on your microcontroller.
+
+
+Care must be taken to ensure that no current leaves the junction through an additional component connected to the circuit; otherwise, the voltage at the junction will change. For example, if Vout is a reference voltage for another purpose, it is important that the current is negligible compared to that
+flowing through the resistors. The inputs on an oscilloscope and an Arduino pin set to INPUT have extremely high resistances, so this is not a concern in this activity. In other cases, you can construct a buffer circuit to prevent changes in voltage.
+
+## 4.2  Analog-to-digital conversion
+
+
+To read a voltage with a microcontroller, you’ll use something called an analog-to-digital converter, or simply an ADC, which converts a voltage into a value (number) that can be used by the microprocessor. For the microcontroller on the Romi, the ADC value is given by the formula,
+Equation 1
+![ADC](https://github.com/UTEP-EE4935-5390-Robotics/Class-Modules/blob/main/wiki%20media/adc1.png)
+
+where the ADC value is rounded to the nearest integer5 and constrained to be between 0 - 1023. For example, if the ADC were to sample 2 V, it would record a value of
+Equation 2
+![ADC](https://github.com/UTEP-EE4935-5390-Robotics/Class-Modules/blob/main/wiki%20media/adc2.png)
+
+The resolution of the ADC is the smallest change in voltage that is needed to change the result by 1. By substituting a 1 for the ADC value in Equation 1 and rearranging for the voltage, one can determine that for the microcontroller on the Romi, the resolution is given by,
+
+Equation 3
+![ADC](https://github.com/UTEP-EE4935-5390-Robotics/Class-Modules/blob/main/wiki%20media/adc3.png)
+
+## 4.3 Reflectance Sensor
+
+Reflectance sensors have several uses, including line tracking or proximity detection. They emit infrared light and then detect how much light is reflected back using the voltage divider you just explored, except that they make their own (IR) light so that the lighting conditions are more consistent.
+
+1. If you have not yet wired up your reflectance array, do so now.
+2. In `platformio`, open the folder `act02-prep.line-sensors`, which reads both reflectance elements using `analogRead()` and prints the results to the Serial Monitor. Note that the pins for reading the line sensors are already defined as `LEFT_LINE_SENSE` and `RIGHT_LINE_SENSE`.
+
+3. Put a piece of dark tape on a white piece of paper. Move the sensors back and forth over the tape. How does the color of the surface affect the output values of the sensor? Record your observations in the your notebook (look at worksheet below).
+
+4. What happens when you lift your Romi up? Does that affect the readings?
+
+
+# 5 Line following using proportional control
+
+Proportional-integral-derivative (PID) control is a common method of controlling motors and other actuators. There are more advanced (and complex) methods that provide better performance, but PID control is easy to implement and works well in many contexts.
+
+Here, we only implement proportional control, where the control effort is proportional to the error. Using motor speed as an example, we can define the `error` and the difference between a target speed and the current (actual) speed. The effort to the motor is the error times some gain, `Kp` . The greater the difference between the target speed and the current speed, the harder the motor works to
+speed up.
+
+Derivative control can improve performance by making turns sharper. Integral control is not necessary and generally lowers performance because due to overshooting.
+
+## 5.1 Motors
+
+As noted in the previous activity, your Romi is driven using two brushed, DC motors. To control the speed of the motors, the microcontroller does not control the supply voltage directly, but uses something called _pulse width modulation (PWM)_ to rapidly cycle the voltage applied to the motor. The percentage of time that the pin is HIGH – referred to as the duty cycle – will affect the apparent voltage applied to the motor. If the duty cycle is small, then only short bursts of current are fed to
+the motor and it turns slowly. For high duty cycles, the motor turns much faster.
+
+Further, the microcontroller cannot produce nearly enough current to power a motor directly. To drive the motors with high currents, a motor driver is used. Different kinds of motors require different driver circuits – a brushed DC motor typically uses an _H-bridge_, so named because the schematic is laid out in the shape of the letter ‘H’. When current flow through different legs of the ‘H’, the motor
+will turn in opposite directions.
+
+## 5.2 Line following using proportional control.
+
+Here, you will implement proportional control for the purpose of line following. Your approach will be to define the error as the _difference_ between the two line sensor elements – when the Romi is centered on the line, both sensor elements will read some level of “gray,” since they will be over the edge of the tape. When the romi deviates from the line, one sensor will read darker than the other
+– it will be up to you to program the Romi to correct itself.
+
+**Procedure**
+
+1. If starting with the workshop code, adjust the kinematic parameters to what you found in the previous activity.
+
+2. Add the `ROBOT_LINING` state to the list of states.
+
+3. Define a variable, `baseSpeed`, and set it to 10 (which is in units of cm per second). What variable type will you use?
+
+4. Add code to `handleKeyPress()` that puts the robot in the ROBOT_LINING state when the SETUP_BTN is pressed. It’s best to define a new function, `beginLineFollowing()`, which sets the state and turns on the LED.
+
+5. Add code so that when the robot is in the `ROBOT_LINING` state, it calls a function, `handleLineFollow()` that takes a `baseSpeed` as a parameter.
+
+6. Edit `handleLineFollowing()` to implement a proportional control algorithm.
+
+     (a) Define an error term that is related to the difference between the sensor outputs and calculate the effort.
+     (b) Define an `turnEffort` that is the error times some constant, `K_p`.
+     (c) Call `chassis.setTwist() `using a combination of `baseSpeed `and the `turnEffort` you calculated above. You’ll have to do some thought experiments to determine if you want to add or subtract from each wheel speed.
+
+7. Using your figure-8 (or whatever course you have), test the basic functionality. Adjust the gain (`K_p`) to give qualitatively good results. Keep your thumb on the `ENTER_SAVE` button in case you need to make an emergency stop!
+
