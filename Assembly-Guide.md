@@ -55,3 +55,5 @@ In this part of the robot build, you will attach a breadboard to the robot.  You
 
      (a) Collect 6 rechargeable batteries and install them in your Romi.
 
+# 5 Phase 3 - Install line sensor array.
+
