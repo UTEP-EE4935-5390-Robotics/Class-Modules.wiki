@@ -87,7 +87,7 @@ Equation 3
 Reflectance sensors have several uses, including line tracking or proximity detection. They emit infrared light and then detect how much light is reflected back using the voltage divider you just explored, except that they make their own (IR) light so that the lighting conditions are more consistent.
 
 1. If you have not yet wired up your reflectance array, do so now.
-2. In `platformio`, open the folder `act02-prep.line-sensors`, which reads both reflectance elements using `analogRead()` and prints the results to the Serial Monitor. Note that the pins for reading the line sensors are already defined as `LEFT_LINE_SENSE` and `RIGHT_LINE_SENSE`.
+2. In `platformio`, open the folder `module03-prep.line-sensors`, which reads both reflectance elements using `analogRead()` and prints the results to the Serial Monitor. Note that the pins for reading the line sensors are already defined as `LEFT_LINE_SENSE` and `RIGHT_LINE_SENSE`.
 
 3. Put a piece of dark tape on a white piece of paper. Move the sensors back and forth over the tape. How does the color of the surface affect the output values of the sensor? Record your observations in the your notebook (look at worksheet below).
 
