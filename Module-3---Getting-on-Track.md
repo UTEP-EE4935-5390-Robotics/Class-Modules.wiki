@@ -93,6 +93,7 @@ Reflectance sensors have several uses, including line tracking or proximity dete
 
 4. What happens when you lift your Romi up? Does that affect the readings?
 
+**Before proceeding, please complete the pre-lab (Section 9) and look at the Worksheet (Section 8) you should complete while doing the remaining exercises.**
 
 # 5 Line following using proportional control
 
@@ -135,4 +136,74 @@ Here, you will implement proportional control for the purpose of line following.
      (c) Call `chassis.setTwist() `using a combination of `baseSpeed `and the `turnEffort` you calculated above. You’ll have to do some thought experiments to determine if you want to add or subtract from each wheel speed.
 
 7. Using your figure-8 (or whatever course you have), test the basic functionality. Adjust the gain (`K_p`) to give qualitatively good results. Keep your thumb on the `ENTER_SAVE` button in case you need to make an emergency stop!
+
+## 5.3 Speed control
+
+One of the most useful features of implementing a state machine is that your robot can do multiple things at once – because none of the code blocks for extensive periods of time, you can respond to multiple inputs (events). You’ve already seen this in it’s ability to both line follow and look for an intersection, but those two functions are so closely tied together that it doesn’t make for a good
+example. Here, you’ll add the ability to control the speed of your Romi while it’s line following.
+
+**Procedure**
+
+1. In your `handleKeyPress()` function, add code that checks if the VOL and VOL- buttons on your IR remote were pressed. Add or subtract 5 to/from `baseSpeed` so that the line following algorithm changes the average value passed to the motors.
+
+2. Test your code. Can you control the speed? How fast can you go?
+
+# 6 Intersections
+
+With the code above, if your robot passes an intersection, it will likely do a short “hiccup” and then continue on its way. To be able to navigate the arena (covered in Activity 4), your robot will need to be able to detect intersections so that is can drive in the right direction. Here, you’ll program your robot to stop at an intersection, where it will wait for another command. You’ll write your program to detect the event of reaching an intersection, which will allow it to continue on when you press a
+new button.
+
+# 7 Handling Intersections
+
+1. Using your observations of the line sensor in Section 4, identify a suitable threshold value that will allow you to determine if a sensor element is over the tape or not. Describe your rationale in your notebook.
+
+2. Edit the checker function, `checkIntersectionEvent()`, to detect the event of reaching an intersection. You must use proper event checking (i.e., your function should only return true upon arriving at the intersection and not while your robot is sitting over the cross tape). Be careful with the logic!
+
+3. In your `ROBOT_LINING `state, add code to check for an intersection. When one is detected, command your vehicle to call the `handleIntersection()` function, which will command the robot to stop and return to the `ROBOT_IDLE` state.
+
+4. Test your system to be sure that it both detects intersections and allow you to command the robot to starts driving again. Can you command it to turn?
+
+# 8 Worksheet
+
+Team exercise
+
+1. Record the results of your experiments with the photoresistor.
+
+![ADC](https://github.com/UTEP-EE4935-5390-Robotics/Class-Modules/blob/main/wiki%20media/adctable1.png)
+Table 1: Record you predictions and observations here. Use as many lines as needed.
+
+2. Record the results of your experiments with the reflectance sensors in Table 2.
+
+![ADC](https://github.com/UTEP-EE4935-5390-Robotics/Class-Modules/blob/main/wiki%20media/adctable2.png)
+Table 2: Record the results of the experiment with the reflectance sensors here. Use one column for each student – as many as needed.
+
+3. Describe how the line sensor works.
+(a) Draw out a schematic.
+(b) Referring to the schematic, describe the behavior of the sensor for both light and dark surfaces. Give qualitative explanation of how and why the voltages change.
+4. Describe your control algorithm. How is the error calculated? How is the effort calculated?
+5. Describe your rationale for the threshold for detecting the tape at an intersection. What happens if you make it too high? Too low?
+6. Describe the results of your testing. Did you meet your requirements? Explain how teleoperation can make it easier to build in autonomous behavior later.
+7. Don’t forget to include your code in your notebook.
+
+# 9 Pre-lab worksheet
+
+1. Identify the key functions that your Romi needs to do to complete the prescribed activity in Table 3. Indicate if the function fits best with Sense/Think/Act and the component/process that will be used to meet that function. Try to break the functionality down into basic components, but you do not have to limit yourself to one of S/T/A.
+
+For example, for the LED in the first lab, you might write:
+
+![ADC](https://github.com/UTEP-EE4935-5390-Robotics/Class-Modules/blob/main/wiki%20media/adctable3.png)
+Table 3: Identify functionality here.
+
+2. Identify two or three important requirements for this activity. While we normally want you to discuss ideas with others, in this case, make the list yourself – you’ll combine your ideas with your team later. Just give a good try and you’ll be fine.
+
+3. With respect to the light-responsive vehicle described in the video on Braitenberg vehicles, (Section 3.1), in each of the figures in Figure 2, the lines represent the influence of the light (illumination of the photoresistor) on the motor. For example, in Figure (a), the the positive connection means that more light on the right sensor will lead to more effort to the right
+wheel.
+
+Describe the behavior of each of the configurations.
+![ADC](https://github.com/UTEP-EE4935-5390-Robotics/Class-Modules/blob/main/wiki%20media/adc_figure2.png)
+Figure 2: Four configurations for a Braitenberg vehicle.
+
+4. For the line (tape) following in this activity, which sensor elements do you think will provide the best performance? Why?
+
+
 
