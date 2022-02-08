@@ -19,11 +19,15 @@ Remember, this is an experimental class, if you see an error, or some of these i
 
 Whew, not bad for one day!
 
-# Days 3 and 4 - January 25/27th - Robot Locomotion
+# Days 3 - 5 - January 25/27th and Feb 1st - Robot Locomotion
 
 In the second week of the course, you will first, complete the first module and demo it to the instructor if you haven't.  Next, you will tackle Module 2, where you will get your robot moving!  A new project has been added to the code repository.  Additionally, the robot assembly guide has been updated for the next steps.
 
 * Now let's [get that robot moving!](https://github.com/UTEP-EE4935-5390-Robotics/Class-Modules/wiki/Module-2---Robot-Locomotion)
 
+# Day 6 - February 3rd  - No Class - Snow Day
 
+# Days 7/8 - February 8/10th - Getting On Track
+
+Welcome back!   For the next module, your team will implement line following to allow your robot to navigate a course.
 
