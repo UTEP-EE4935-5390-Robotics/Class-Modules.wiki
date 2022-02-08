@@ -1,4 +1,4 @@
-# Introduction
+# 1 Introduction
 
 (Adapted from 2022 WPI NSF Robotics Workshop - Staying on Track)
 
@@ -30,3 +30,32 @@ For successful completion of this unit, a student will be able to:
 * Implement proportional control for common robotics problems,
 * Describe how feedback control is used for line following, and
 * Describe how parameters in a control algorithm (e.g., the gain) affect system performance.
+
+# 2 Overview
+
+## 2.1 Problem Statement
+Your goal is to enable your robot to drive a “figure-8” made from tape on a white surface. While driving, you must be able to adjust the speed of the robot using the IR remote. The robot must stop when it reaches the intersection, accept a turn command, and then resume travelling once it is again commanded by the IR remote.
+
+# 3 Preparation
+
+## 3.1 Resources
+
+* You’ll watch this video on [Braitenberg vehicles](https://www.youtube.com/watch?v=A-fxij3zM7g) for the Pre-lab.
+
+## 3.2 Materials
+
+* Your Romi,
+* The line sensor array,
+* A course for line following.
+
+Your line sensor array contains six independent sensor elements, two of which you will connect to your Romi Control Board to get started.
+
+# 4 The line sensor array
+
+You have been provided with a [line sensor array](https://www.pololu.com/product/4246) from Pololu. Pololu makes a huge variety of sensor arrays, which vary in the number of elements, spacing, and power, but there are two main variants: a digital version and an analog version. You have the analog version. The analog version pairs a fixed resistor with a phototransistor, which has similar functionality to a photoresistor: When light hits a photoresistor or phototransistor, electrons are energized such that current flows more easily – the resistance decreases with increasing amounts of light (energy). When paired with a fixed resistor in a voltage divider, voltage between the two elements will be dependent on the amount of light hitting the photoreactive component. A microcontroller can be used to read that voltage, which enables it to determine how much light – at least qualitatively – is hitting the sensor. To understand better how all that works, let’s discuss some fundamental electronics.
+
+## 4.1 The Voltage Divider
+
+A voltage divider circuit consists of two (or more) resistors in series and can be used to translate a change in resistance (such as a phototransistor that responds to light) into light into a change in voltage that can then be easily read by a microcontroller.  It is by far the most common circuit you may find in electronics.
+
+Please check out the details on the voltage divider on [Wikipedia](https://en.wikipedia.org/wiki/Voltage_divider).   Observe Figure 1 on that page and the resulting relationship between Vin and Vout with Z1 and Z2.   Reproduce these in your notebook. 
