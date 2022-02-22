@@ -64,3 +64,57 @@ See the Figure below for mounting.     Using two (2) 3/4" standoffs, attach the 
 Connect the 5V and Ground connections to the corresponding points on your breadboard. Connect one line sensor to pin A3 of your microcontroller and a second line sensor to A4 of your sensor.  You will likely want to skip a few in between to make room for the tape.
 
 ![Romi with Line Sensor](https://github.com/UTEP-EE4935-5390-Robotics/Class-Modules/blob/main/wiki%20media/linesensor.png)
+
+# 6 Phase 4 - Big Beefy Arm
+
+
+**Assembling the lifter arm**
+
+
+The instructions below are for a nominal arm configuration. One of the later activities includes determining a better arm configuration and reconfiguring the arm. As such, we do not give specific instructions, as the exact configuration isn’t important. The configuration shown in the figures is a good place to start.
+
+Note: We have found that motor vibrations and driving tend to cause the nuts to work themselves loose over time. Be sure to tighten screws and nuts well and check/tighten them periodically. Keep in mind that not every 3d print is the same – you may need to clean out support material or ream out a hole with a small screwdriver. Figure 2 shows the 3d printed parts for the arm assembly. You may have also received a mount for the ultrasonic rangefinder – we find that it is easier to simply mount the rangefinder in a breadboard. If you choose to use the mount, you may have to file out the holes to match your sensor.
+
+**Procedure**
+
+1. Install the 1” and 1 1/2” standoffs on the expansion plate, as shown in Figure 3. Not every hole on the expansion plate lines up with a hole on the Romi base, so take care to put the standoffs in the holes shown. Test the alignment with the Romi base, but don’t attach it yet – you’ll want to attach the servo and arm mounts first.
+
+![Robot Assembly](https://github.com/UTEP-EE4935-5390-Robotics/Class-Modules/blob/main/asm_fig2.png)
+![Robot Assembly](https://github.com/UTEP-EE4935-5390-Robotics/Class-Modules/blob/main/asm_fig3.png)
+
+2. Attach the servo and arm mounts to the expansion plate with 3/4” screws. Relative alignment is important so that the coupler can connect the servo horn to the arm. Figure 8 shows what you are working towards. Figure 4 shows a good starting configuration for the mounts.
+Some participants have noted that the pictured position of the screws can interfere with one of the motors. The arrow in the image indicates a better location for the screw.
+
+![Robot Assembly](https://github.com/UTEP-EE4935-5390-Robotics/Class-Modules/blob/main/asm_fig4.png)
+
+3. Using 3/4” screws, mount the servo in the servo bracket. Be careful that the screw doesn’t damage the wires coming out of the servo. Mount the horn on the servo using the smallest screw in the package of servo parts. You will want to attach the horn so that it ranges from
+straight up to straight down. Figure 5 shows the horn at the upward extreme. You can use the horn to gently drive the servo to one extreme or the other so you can properly align it.
+
+![Robot Assembly](https://github.com/UTEP-EE4935-5390-Robotics/Class-Modules/blob/main/asm_fig5.png)
+
+4. Attach the arm to the arm mount with a 1 1/4”screw as shown in Figure 6.
+
+
+![Robot Assembly](https://github.com/UTEP-EE4935-5390-Robotics/Class-Modules/blob/main/asm_fig6.png)
+
+5. Using 3/4” screws and the provided bushings, attach the coupler to the servo horn and arm, as shown in Figure 7. Use the slightly larger hole near the end of the horn – the screw will be a tight fit, so be gentle when screwing the couple on. You will want to screw from the horn side so that the excess screw length doesn’t interfere with the servo motion.
+
+![Robot Assembly](https://github.com/UTEP-EE4935-5390-Robotics/Class-Modules/blob/main/asm_fig7.png)
+
+6. Attach the expansion plate/arm assembly to the Romi base, as shown in Figure 8. Note that some of the screws screw in from the battery compartment.
+
+7. Wiring for the servo is described below.
+
+
+![Robot Assembly](https://github.com/UTEP-EE4935-5390-Robotics/Class-Modules/blob/main/asm_fig8.png)
+
+**Wiring**
+
+Connect the ultrasonic rangefinder.
+
+(a) Insert the ultrasonic rangefinder such that it is pointing forward. Connect Vcc on the rangefinder to the ‘+’ rail and Gnd to the ‘-’ rail. Connect the Echo pin to pin 11 on the Romi. Connect the Trig pin to pin 4.
+
+Connect the servo.
+(a) Break off four of the breakaway pins and connect the servo wires to the breadboard. Use a wire to connect the red wire of the servo to the ‘+’ rail and the black wire to the ‘-’ rail.
+
+(b) Use a wire to connect the white servo wire to pin 5. You can leave the green wire on the servo disconnected.
