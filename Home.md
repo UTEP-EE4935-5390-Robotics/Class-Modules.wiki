@@ -31,3 +31,14 @@ In the second week of the course, you will first, complete the first module and 
 
 Welcome back!   For the next module, your team will implement line following to allow your robot to navigate a course.
 
+# Days 9-12? - Big Beefy Arm
+
+The next module is the ultrasonic distance sensor and robot arm.
+
+# March 1st - 10th - Midterm Competition
+
+The objective of the next time period is to complete all modules and work on the midterm competition.
+The competition will be held on March 22ns in class, and your notebooks will be due (in paper copy) at the end of class.
+
+Teams should demonstrate fast line following with ultrasonic speed variation.   Undergrads should be able to detect an obstacle and stop.  Grads should be able to adjust their speed and match it to a moving obstacle (adaptive cruise control).   Since the robot arm is not needed for the competition, teams may choose to complete the arm tasks after the competition.  They WILL need the arm later.
+
