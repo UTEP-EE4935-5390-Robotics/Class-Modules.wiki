@@ -39,23 +39,33 @@ You will need to add several libraries to your ini file to include the diplay.  
 Below is an example program for an Arduino included for the SSD1306 using the display you are using.    Use this code as a starting point to incorporate the display into your project.  Here is a tool for converting bitmaps to CPP code: [http://javl.github.io/image2cpp/](http://javl.github.io/image2cpp/)
 
 `/**************************************************************************`
+
  `This is an example for our Monochrome OLEDs based on SSD1306 drivers`
 
  `Pick one up today in the adafruit shop!`
- `------> http://www.adafruit.com/category/63_98`
+ 
+`------> http://www.adafruit.com/category/63_98`
 
  `This example is for a 128x32 pixel display using I2C to communicate`
- `3 pins are required to interface (two I2C and one reset).`
+ 
+`3 pins are required to interface (two I2C and one reset).`
 
  `Adafruit invests time and resources providing this open`
- `source code, please support Adafruit and open-source`
+ 
+`source code, please support Adafruit and open-source`
+
  `hardware by purchasing products from Adafruit!`
 
  `Written by Limor Fried/Ladyada for Adafruit Industries,`
+
  `with contributions from the open source community.`
- `BSD license, check license.txt for more information`
- `All text above, and the splash screen below must be`
+ 
+`BSD license, check license.txt for more information`
+ 
+`All text above, and the splash screen below must be`
+
  `included in any redistribution.`
+
  `**************************************************************************/`
 
 `#include <SPI.h>`
