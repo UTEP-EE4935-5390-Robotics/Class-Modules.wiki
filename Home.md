@@ -4,11 +4,11 @@ This course is adapted from the [2022 WPI NSF Intro to Robotics Workshop](https:
 
 This site is intended for the Spring 2022 UTEP EE4395 / EE5390 Mobile Robotics course.  If you spot an error, please notify the instructor.
 
-# Day 1 - January 18th - Introductions
+# Day 1 - January 17th - Introductions
 
 Today we went over the syllabus and covered basic introductory material.  Please visit the UTEP Blackboard page for more information if you missed it.
 
-# Day 2 - January 20th - Getting Started
+# Day 2 - January 19th - Getting Started
 
 For the first module, you will be assembling your basic Romi robot platform and will get getting your software environment installed and working.  By the end of this class, you will have a working robot and be able to program it.  _Yay!_
 
@@ -19,15 +19,15 @@ Remember, this is an experimental class, if you see an error, or some of these i
 
 Whew, not bad for one day!
 
-# Days 3 - 5 - January 25/27th and Feb 1st - Robot Locomotion
+# Days 3 - 5 - January 24/26th and Jan 31st - Robot Locomotion
 
 In the second week of the course, you will first, complete the first module and demo it to the instructor if you haven't.  Next, you will tackle Module 2, where you will get your robot moving!  A new project has been added to the code repository.  Additionally, the robot assembly guide has been updated for the next steps.
 
 * Now let's [get that robot moving!](https://github.com/UTEP-EE4935-5390-Robotics/Class-Modules/wiki/Module-2---Robot-Locomotion)
 
-# Day 6 - February 3rd  - No Class - Snow Day
+# Day 6 - February 2nd  - No Class - Snow Day
 
-# Days 7/8 - February 8/10th - Getting On Track
+# Days 7/8 - February 7/9th - Getting On Track
 
 Welcome back!   For the next module, your team will implement line following to allow your robot to navigate a course.
 
