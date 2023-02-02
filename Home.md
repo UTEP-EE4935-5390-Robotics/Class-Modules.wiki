@@ -25,11 +25,10 @@ In the second week of the course, you will first, complete the first module and 
 
 * Now let's [get that robot moving!](https://github.com/UTEP-EE4935-5390-Robotics/Class-Modules/wiki/Module-2---Robot-Locomotion)
 
-# Day 6 - February 2nd  - No Class - Snow Day
-
-# Days 7/8 - February 7/9th - Getting On Track
+# Days 6/7/8 - February 2nd and 7/9th - Getting On Track
 
 Welcome back!   For the next module, your team will implement line following to allow your robot to navigate a course.
+First notebook check is due Friday February 3rd by 5pm.  Either in Dr Roberts' office (A310) of the ECE Department office.
 
 # Days 9-12? - Big Beefy Arm
 
