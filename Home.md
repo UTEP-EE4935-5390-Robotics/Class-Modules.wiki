@@ -14,7 +14,7 @@ For the first module, you will be assembling your basic Romi robot platform and 
 
 Remember, this is an experimental class, if you see an error, or some of these instructions are unclear, please make a note of it in your laboratory notebook and let the instructor know, so he can fix it!
 
-* Now, let's [build a robot!](https://github.com/UTEP-EE4935-5390-Robotics/Module-1---Getting-Started/wiki/Assembly-Guide)
+* Now, let's [build a robot!](https://github.com/UTEP-EE4935-5390-Robotics/Module-1---Getting-Started/wiki/Assembly-Guide) - Only do phase 1 of the build.
 * Next, let's [program a robot!](https://github.com/UTEP-EE4935-5390-Robotics/Module-1---Getting-Started/wiki/Module-1----Getting-Started)
 
 Whew, not bad for one day!
