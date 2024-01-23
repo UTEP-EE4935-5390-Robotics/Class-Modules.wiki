@@ -8,7 +8,7 @@ This site is intended for the Spring 2022 UTEP EE4395 / EE5390 Mobile Robotics c
 
 Today we went over the syllabus and covered basic introductory material.  Please visit the UTEP Blackboard page for more information if you missed it.
 
-# Day 2 - January 18th - Getting Started
+# Days 2+ - January 18th - Getting Started
 
 For the first module, you will be assembling your basic Romi robot platform and will get getting your software environment installed and working.  By the end of this class, you will have a working robot and be able to program it.  _Yay!_
 
