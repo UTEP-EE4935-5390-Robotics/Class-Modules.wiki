@@ -1,4 +1,4 @@
-# Welcome to the UTEP Spring 2023 EE3360 Introduction to Robotics and Autonomous Systems class wiki!
+# Welcome to the UTEP Spring 2024 EE3360 Introduction to Robotics and Autonomous Systems class wiki!
 
 This course is adapted from the [2022 WPI NSF Intro to Robotics Workshop](https://github.com/WPIRoboticsEngineering/NSF-Intro-to-Robotics-Workshop/) held in January 2022.
 
