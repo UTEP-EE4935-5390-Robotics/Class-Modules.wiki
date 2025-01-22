@@ -25,7 +25,7 @@ Congratulations, you have a rolling chassis!  You will become good friends with 
      Try to be gentle when operating them.  The slide switch does not need to be used, only the push button.
 
 Now, you can return to the main page and complete the _Hello World activity_ to get started programming your robot!
-
+<!--
 # 4 Phase 2 - Breadboard and IR remote control (For Jan 25th lab)
 
 In this part of the robot build, you will attach a breadboard to the robot.  You will then wire the IR receiver to the robot so you can control it remotely.  There are many locations to mount the breadboard, but an example is shown below.   To complete the part of the build you will need.
@@ -118,3 +118,4 @@ Connect the servo.
 (a) Break off four of the breakaway pins and connect the servo wires to the breadboard. Use a wire to connect the red wire of the servo to the ‘+’ rail and the black wire to the ‘-’ rail.
 
 (b) Use a wire to connect the white servo wire to pin 5. You can leave the green wire on the servo disconnected.
+-->
