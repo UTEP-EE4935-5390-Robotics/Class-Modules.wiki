@@ -31,7 +31,7 @@ Welcome back!   For the next module, your team will implement line following to 
 
 * Now let's [Get on Track] (https://github.com/UTEP-EE4935-5390-Robotics/Class-Modules/wiki/Module-3---Getting-on-Track)
 
-# April 2nd - Big Beefy Arm --> Work on the Final competition
+# April 2nd - Big Beefy Arm -- Work on the Final competition
 
 The next module is the ultrasonic distance sensor and robot arms and displays.  These will be needed for the final competition. 
 -->
