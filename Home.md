@@ -41,6 +41,7 @@ The next module is the ultrasonic distance sensor and robot arms and displays.  
 * **Compile tools unavailable** If you have opened a folder in VSCode, but it cannot find _platformio_ or there is no compile button.  Don't panic!  You have to open folders at the "right level".  That means you can only open one project at a time, that has a _platformio.ini_ inside of it.   If you have accidentally opened two or more projects, (or the entire folder of them), then _platformio_ gets confused.   Check what you have opened carefully.
 
 * **Uploading to the robot repeatedly fails.** Here, your code compiles, but you cannot upload – _platformio_ says “looking for upload port,” but it cannot find one. This occurs when the microcontroller gets in a state where the USB is tied up (more formally, it cannot execute and interrupt to read from the USB stream). This problem is almost always fixed with a “double-tap” of the reset button, which forces the microcontroller into _bootloader_ mode. Timing is important, but following these guidelines generally works:
+
 '''
 – Click the upload button and then immediately press the Reset button twice in rapid succession. Let the computer try to upload. If it works, you’re done. If not,
 
