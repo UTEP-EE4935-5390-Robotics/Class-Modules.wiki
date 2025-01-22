@@ -7,7 +7,7 @@ This site is intended for the Spring 2025 UTEP ECE3360 Mobile Robotics course.  
 # Day 1 - January 22nd - Introductions
 
 Today we went over the syllabus and covered basic introductory material.  Please visit the UTEP Blackboard page for more information if you missed it.
-
+<!--
 # Days 2+ - January 27th - Getting Started
 
 For the first module, you will be assembling your basic Romi robot platform and will get getting your software environment installed and working.  By the end of this class, you will have a working robot and be able to program it.  _Yay!_
@@ -19,7 +19,7 @@ Remember, this is an experimental class, if you see an error, or some of these i
 
 Whew, not bad for one day!
 
-<!-- # Days 3 - 5 - January 30th-Feb 6th - Robot Locomotion
+ # Days 3 - 5 - January 30th-Feb 6th - Robot Locomotion
 
 In the second week of the course, you will first, complete the first module and demo it to the instructor if you haven't.  Next, you will tackle Module 2, where you will get your robot moving!  A new project has been added to the code repository.  Additionally, the robot assembly guide has been updated for the next steps.
 
@@ -33,7 +33,8 @@ Welcome back!   For the next module, your team will implement line following to 
 
 # April 2nd - Big Beefy Arm --> Work on the Final competition
 
-The next module is the ultrasonic distance sensor and robot arms and displays.  These will be needed for the final competition. -->
+The next module is the ultrasonic distance sensor and robot arms and displays.  These will be needed for the final competition. 
+-->
 
 
 
