@@ -43,6 +43,7 @@ The next module is the ultrasonic distance sensor and robot arms and displays.  
 * **Uploading to the robot repeatedly fails.** Here, your code compiles, but you cannot upload – _platformio_ says “looking for upload port,” but it cannot find one. This occurs when the microcontroller gets in a state where the USB is tied up (more formally, it cannot execute and interrupt to read from the USB stream). This problem is almost always fixed with a “double-tap” of the reset button, which forces the microcontroller into _bootloader_ mode. Timing is important, but following these guidelines generally works:
 
 – Click the upload button and then immediately press the Reset button twice in rapid succession. Let the computer try to upload. If it works, you’re done. If not,
+
 – Do the procedure again, but this time, as soon as the upload tool says that it’s looking for
 an upload port, double-tap again.
 
