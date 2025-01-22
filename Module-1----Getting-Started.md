@@ -2,7 +2,7 @@
 
 This tutorial is adapted from the [2022 WPI NSF Intro to Robotics Workshop](https://github.com/WPIRoboticsEngineering/NSF-Intro-to-Robotics-Workshop/blob/main/activities/build%20instructions/hello%20world.pdf)
 
-This tutorial is intended for the Spring 2022 UTEP EE4395 / EE5390 Mobile Robotics course.  If you spot an error, please notify the instructor.
+This tutorial is intended for the UTEP ECE3360 Mobile Robotics course.  If you spot an error, please notify the instructor.
 
 # 1 Introduction
 In this exercise, you’ll be introduced to programming a microcontroller. We’ll provide you with some
@@ -61,9 +61,9 @@ Concerned about privacy? By default, both `VSCode` and `platformio` share teleme
 
 1. **Clone a repository using Github Desktop.** First, install [Github Desktop](https://docs.github.com/en/desktop/installing-and-configuring-github-desktop/installing-and-authenticating-to-github-desktop/installing-github-desktop). You may also need to install [git](https://git-scm.com/downloads) itself, depending on how your computer was originally set up. 
 
-After installation, use your web browser to navigate [the EE4395/EE5390 class page](https://github.com/UTEP-EE4935-5390-Robotics/Module-Code). Click the green “Code” button and choose “Open with Github Desktop”. Follow the instructions and put the repository in the folder of your choice
+After installation, use your web browser to navigate [the ECE3360/EE4395/EE5390 class page](https://github.com/UTEP-EE4935-5390-Robotics/Module-Code). Click the green “Code” button and choose “Open with Github Desktop”. Follow the instructions and put the repository in the folder of your choice
 
-2. **Download the examples as a `.zip` file and unzip it.** Use your browser to navigate the [the EE4395/EE5390 class page](https://github.com/UTEP-EE4935-5390-Robotics/Module-Code). Click the green “Code” button and choose “Download ZIP”. Save the .zip file and unzip it into the directory of your choice.
+2. **Download the examples as a `.zip` file and unzip it.** Use your browser to navigate the [the ECE3360/EE4395/EE5390 class page](https://github.com/UTEP-EE4935-5390-Robotics/Module-Code). Click the green “Code” button and choose “Download ZIP”. Save the .zip file and unzip it into the directory of your choice.
 
 * Windows users may need to install a board driver from Pololu. Scroll down to “Pololu A-Star 32U4 drivers for Windows” on [the Romi Control Board Resources page](https://www.pololu.com/product/3544/resources) from Pololu.
 
