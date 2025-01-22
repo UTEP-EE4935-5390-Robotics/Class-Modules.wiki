@@ -39,7 +39,7 @@ of the Control Board.
 
 To get started:
 
-* Review [How do microcontrollers work?](https://www.autodesk.com/products/eagle/blog/how-microcontrollers-work/)
+* Review [How do microcontrollers work?](https://www.autodesk.com/products/fusion-360/blog/how-microcontrollers-work/)
 
 * Install an Integrated Development Environment (IDE), which you will need for programming your robot. For this course, we will be using `Visual Studio Code` (VSCode) with the `platformio` extension, and all example code used in the class will be formatted for use in this environment. _**If you are using a UTEP computer, you the instructor may need to help with installation of the software.**_
 
