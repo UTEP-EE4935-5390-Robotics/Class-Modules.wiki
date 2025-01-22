@@ -2,7 +2,7 @@
 
 This course is adapted from the [2022 WPI NSF Intro to Robotics Workshop](https://github.com/WPIRoboticsEngineering/NSF-Intro-to-Robotics-Workshop/) held in January 2022.
 
-This site is intended for the Spring 2025 UTEP ECE3360 Mobile Robotics course.  If you spot an error, please notify the instructor.
+This site is intended for the UTEP ECE3360 Mobile Robotics course.  If you spot an error, please notify the instructor.
 
 # Day 1 - January 22nd - Introductions
 
