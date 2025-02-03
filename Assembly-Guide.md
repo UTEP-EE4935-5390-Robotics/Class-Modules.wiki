@@ -25,7 +25,7 @@ Congratulations, you have a rolling chassis!  You will become good friends with 
      Try to be gentle when operating them.  The slide switch does not need to be used, only the push button.
 
 Now, you can return to the main page and complete the _Hello World activity_ to get started programming your robot!
-<!--
+
 # 4 Phase 2 - Breadboard and IR remote control (For Jan 25th lab)
 
 In this part of the robot build, you will attach a breadboard to the robot.  You will then wire the IR receiver to the robot so you can control it remotely.  There are many locations to mount the breadboard, but an example is shown below.   To complete the part of the build you will need.
@@ -54,7 +54,7 @@ In this part of the robot build, you will attach a breadboard to the robot.  You
 3. Install batteries
 
      (a) Collect 6 rechargeable batteries and install them in your Romi.
-
+<!--
 # 5 Phase 3 - Install line sensor array.
 
 In this part of the process, you will install the line sensor array.  You may need to remove and reinstall your breadboard.
