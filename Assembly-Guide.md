@@ -54,7 +54,7 @@ In this part of the robot build, you will attach a breadboard to the robot.  You
 3. Install batteries
 
      (a) Collect 6 rechargeable batteries and install them in your Romi.
-<!--
+
 # 5 Phase 3 - Install line sensor array.
 
 In this part of the process, you will install the line sensor array.  You may need to remove and reinstall your breadboard.
@@ -64,6 +64,7 @@ See the Figure below for mounting.     Using two (2) 3/4" standoffs, attach the 
 Connect the 5V and Ground connections to the corresponding points on your breadboard. Connect one line sensor to pin A3 of your microcontroller and a second line sensor to A4 of your sensor.  You will likely want to skip a few in between to make room for the tape.
 
 ![Romi with Line Sensor](https://github.com/UTEP-EE4935-5390-Robotics/Class-Modules/blob/main/wiki%20media/linesensor.png)
+<!--
 
 # 6 Phase 4 - Big Beefy Arm
 
