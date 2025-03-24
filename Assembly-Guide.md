@@ -64,7 +64,7 @@ See the Figure below for mounting.     Using two (2) 3/4" standoffs, attach the 
 Connect the 5V and Ground connections to the corresponding points on your breadboard. Connect one line sensor to pin A3 of your microcontroller and a second line sensor to A4 of your sensor.  You will likely want to skip a few in between to make room for the tape.
 
 ![Romi with Line Sensor](https://github.com/UTEP-EE4935-5390-Robotics/Class-Modules/blob/main/wiki%20media/linesensor.png)
-<!--
+
 
 # 6 Phase 4 - Big Beefy Arm
 
@@ -119,4 +119,3 @@ Connect the servo.
 (a) Break off four of the breakaway pins and connect the servo wires to the breadboard. Use a wire to connect the red wire of the servo to the ‘+’ rail and the black wire to the ‘-’ rail.
 
 (b) Use a wire to connect the white servo wire to pin 5. You can leave the green wire on the servo disconnected.
--->
