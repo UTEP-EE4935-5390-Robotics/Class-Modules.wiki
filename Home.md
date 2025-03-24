@@ -33,7 +33,11 @@ Welcome back!   For the next module, your team will implement line following to 
 
 # March 24th - Big Beefy Arm -- Work on the Final competition
 
-The next module is the ultrasonic distance sensor and robot arms and displays.  These will be needed for the final competition. 
+If you look to the right you will find three more modules.
+The next module is the ultrasonic distance sensor and robot arms. 
+After that there is an OLED display module.
+Finally there is a module on 3D printing.  
+These will be needed for the final competition. You should work through them quickly to prepare for the final competition.
 
 
 # Troubleshooting Guide
